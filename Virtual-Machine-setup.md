@@ -1,8 +1,16 @@
 # Virtual Machine setup
 
-## Download and Install [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) or [VMWare Workstation](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) (VMWare Player may not support Internal Network).
 
-**NOTE:** This guide assumes you are using VMWare Workstation. The steps that differ for VirtualBox will be mentioned.
+## Prerequisite
+
+1. Windows, Linux or Mac, the software supports all.
+2. Download and Install [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) or [VMWare Workstation](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) (VMWare Player may not support Internal Network).
+
+**NOTE:** This guide assumes you are using VMWare Workstation. The steps for VirtualBox is mostly the same, except the naming.
+
+---
+
+
 
 
 ## Setup a new Virtual Machine:
@@ -16,7 +24,7 @@
 - Ubuntu 22.04 [Desktop](https://ubuntu.com/download/desktop/thank-you?version=22.04.3&architecture=amd64) or [Server](https://ubuntu.com/download/server)
 - Any [Linux Mint variant](https://linuxmint.com/download.php)
 - [Linux Mint Debian-12 Edition](https://linuxmint.com/download_lmde.php)
-- [BunsenLabs based on Debian 11](https://ddl.bunsenlabs.org/ddl/beryllium-1-amd64.hybrid.iso)
+- [BunsenLabs based on Debian 11](https://ddl.bunsenlabs.org/ddl/beryllium-1-amd64.hybrid.iso)  **<-- My choice**
 
 > Use Ubuntu Desktop or Linux Mint for the most convenience; BunsenLabs for the most lightweight but harder to use. Note that this script repo is for Debian/Ubuntu-based only.
 
