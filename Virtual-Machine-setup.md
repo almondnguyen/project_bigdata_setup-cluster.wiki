@@ -14,7 +14,7 @@
 
 **1. Use Typical Configuration**
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/4e004ac2-246e-4ebd-ab46-75d30b581a6d)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/1_VMConf.png)
 
 **2. Use ISO Image**
 > Download an ISO image of a Linux OS and select it here. Some choices I'd recommend: 
@@ -25,37 +25,34 @@
 
 > Use Ubuntu Desktop or Linux Mint for the most convenience; BunsenLabs for the most lightweight but harder to use. Note that this script repo is for Debian/Ubuntu-based only.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/175ed06d-0b92-4387-8131-33eca4f8bb9a)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/2_ISO.png)
 
 
 **3. Select Guest OS**
 
 > Choose Linux and either Ubuntu 64-bit or Debian 11.x/12.x 64-bit here.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/990e8cae-b7f9-47cc-b53e-b354efbac667)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/3_OSType.png)
 
 **4. Name and location**
 
 > DIY, no need to explain
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/f1340e60-71ca-4d0b-afbc-15d28525924a)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/4_VMLoc.png)
 
 **5. Disk size**
 
 > 30GB is most optimal, 15GB if your storage is running out (Note, Ubuntu 22 _REQUIRES_ 25GB+). It is expandable later on.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/62c692c1-48cb-477d-b60c-c43c17c8b6fa)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/5_DiskSize.png)
 
 **6. Customize Hardware**
 
 > You will be greeted with a summary; click `Customize Hardware`.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/017fe1eb-8c97-4192-9d89-aa7d89a870d0)
-
 > Click `+ Add` -> `Network Adapter`. Then select LAN segment in the right hand side. If the selection is empty, click the button below, then `Add`, and name it anything (the name isn't important, its existence is).
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/298b469e-a890-49f9-a591-d6d24298d371)
-
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/6_custHW.png)
 
 ## Boot the Virtual Machine
 
@@ -67,13 +64,13 @@
 - Q: it asks for which Internet adapter (Debian). What to select?
 - A: You can see the VM status bar at the bottom-right of the window here. Disconnect the second Internet adapter.
 
-![bigdata_setup-cluster_assets_disable-2nd-adapter](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/76754de6-1d91-4a69-9349-bf426229ee0d)
+![bigdata_setup-cluster_assets_disable-2nd-adapter](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/7_faq_2adapters.png)
 
 ## Clone the VM
 
 > After you have the VM setup and booted, you can use the cloning function of the VM software. Please use `full clone` option if presented.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/33266678-452b-4826-886d-d83111094d0e)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/8_cloneVM.jpg)
 
 
 ## Configure Internal Network
@@ -86,4 +83,4 @@
 - for datanode1 use 10.0.0.10; subnet 255.0.0.0 and gateway 10.0.0.2.
 - for datanode1 use 10.0.0.11; subnet 255.0.0.0 and gateway 10.0.0.2.
 
-![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/f2c551dd-783e-4bf2-958c-d5ac6192e9a0)
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/9_staticIP.png)
