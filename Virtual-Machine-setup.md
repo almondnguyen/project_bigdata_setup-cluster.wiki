@@ -64,6 +64,8 @@
 
 > This step is simply just: read the instruction, install them as told.
 
+> Remember to set username to `hduser`, domain/hostname or computer name to `namenode`. You can change the latter, later.
+
 > FAQs:
 - Q: it asks for which Internet adapter (Debian). What to select?
 - A: You can see the VM status bar at the bottom-right of the window here. Disconnect the second Internet adapter.
@@ -71,6 +73,12 @@
 ![bigdata_setup-cluster_assets_disable-2nd-adapter](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/76754de6-1d91-4a69-9349-bf426229ee0d)
 
 
-## Setup basic Hadoop
+## Configure Internal Network
 
-Follow the non-existent link here: ..?
+<TO BE FILLED IN FOR UBUNTU-BASED DISTRO>
+
+<NOTE: set 2nd Ethernet -> static IP
+
+- for namenode use 10.0.0.2 and subnet 255.0.0.0 (8)
+- for datanode1 use 10.0.0.10; subnet 255.0.0.0 and gateway 10.0.0.2.
+- for datanode1 use 10.0.0.11; subnet 255.0.0.0 and gateway 10.0.0.2.
