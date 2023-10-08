@@ -69,6 +69,12 @@
 
 ![bigdata_setup-cluster_assets_disable-2nd-adapter](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/76754de6-1d91-4a69-9349-bf426229ee0d)
 
+## Clone the VM
+
+> After you have the VM setup and booted, you can use the cloning function of the VM software. Please use `full clone` option if presented.
+
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/33266678-452b-4826-886d-d83111094d0e)
+
 
 ## Configure Internal Network
 
@@ -79,3 +85,5 @@
 - for namenode use 10.0.0.2 and subnet 255.0.0.0 (8)
 - for datanode1 use 10.0.0.10; subnet 255.0.0.0 and gateway 10.0.0.2.
 - for datanode1 use 10.0.0.11; subnet 255.0.0.0 and gateway 10.0.0.2.
+
+![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/f2c551dd-783e-4bf2-958c-d5ac6192e9a0)
