@@ -1,5 +1,3 @@
-# Setup Hadoop, YARN and MapReduce configurations
-
 ## Prerequisite
 As mentioned in the README, this script repo _assumes_ the following:
 - The cluster consists of 3 nodes, 1 namenode at hduser@namenode, 2 datanodes at hduser@datanode1 and hduser@datanode2.
