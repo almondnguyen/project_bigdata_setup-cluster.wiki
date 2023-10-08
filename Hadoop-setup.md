@@ -36,7 +36,7 @@ $ ./run_namenode.sh
 
 _**2. For Datanodes**_
 
-> Confirm that your terminal shows `hduser@ <anything BUT NOT namenode>`
+> Confirm that your terminal shows `hduser@ <anything>`
 
 > For first datanode, input `datanode1`, for the second, `datanode2`. Due to the hardcoded nature of the script, other names are not supported. After running the below command, reboot the VM.
 
