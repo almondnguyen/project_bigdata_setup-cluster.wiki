@@ -1,6 +1,3 @@
-# Virtual Machine setup
-
-
 ## Prerequisite
 
 1. Windows, Linux or Mac, the software supports all.
