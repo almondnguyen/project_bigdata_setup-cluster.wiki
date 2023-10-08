@@ -81,6 +81,6 @@
 
 - for namenode use 10.0.0.2 and subnet 255.0.0.0 (8)
 - for datanode1 use 10.0.0.10; subnet 255.0.0.0 and gateway 10.0.0.2.
-- for datanode1 use 10.0.0.11; subnet 255.0.0.0 and gateway 10.0.0.2.
+- for datanode2 use 10.0.0.11; subnet 255.0.0.0 and gateway 10.0.0.2.
 
 ![image](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-vm/9_staticIP.png)
