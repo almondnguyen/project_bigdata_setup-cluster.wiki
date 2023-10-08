@@ -57,7 +57,7 @@ $ ./run_datanode.sh datanode2
 - etc/hadoop/workers
 ```
 
-![HDP_Namenode_0-2023-10-08-02-59-05](https://github.com/almondnguyen/project_bigdata_setup-cluster/assets/42428221/d96a2ca9-2ff1-4957-8516-282c7e56e69f)
+![0_res_mapreduce-21.png](https://github.com/almondnguyen/project_bigdata_setup-cluster/blob/908f9c75b1664a069a7b1e42f9a4d86037eec7bd/assets/setup-hadoop/0_res_mapreduce-21.png)
 
 ### Running Hadoop
 
@@ -68,4 +68,4 @@ $ sbin/start-dfs.sh
 $ sbin/start-yarn.sh
 ```
 
-> Site is at `namenode:9000`
+> Site is at `namenode:9870`
